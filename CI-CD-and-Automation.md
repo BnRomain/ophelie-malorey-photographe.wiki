@@ -2,7 +2,7 @@
 
 ## 🚀 Why automate a static site?
 
-The site was delivered in June 2026 as two pages, a stylesheet and a script. In September 2026, I applied to it the CI/CD, automation and security setup first built on my [jpeg-compression](https://github.com/BnRomain/jpeg-compression) project, then on [tracker-powerlifting](https://github.com/BnRomain/tracker-powerlifting), [dog-breed-classification](https://github.com/BnRomain/dog-breed-classification) and [himalayan-expedition-success](https://github.com/BnRomain/himalayan-expedition-success): linters, a consistency check of the site, dependency updates and security scanning. For a client site, the check matters most: a broken image, a stale URL in the sitemap or a 6 MB photograph can no longer reach `main`.
+The site was built in 2025 and given its SEO and GEO pass in June 2026: two pages, a stylesheet and a script. In September 2026, I applied to it the CI/CD, automation and security setup first built on my [jpeg-compression](https://github.com/BnRomain/jpeg-compression) project, then on [tracker-powerlifting](https://github.com/BnRomain/tracker-powerlifting), [dog-breed-classification](https://github.com/BnRomain/dog-breed-classification) and [himalayan-expedition-success](https://github.com/BnRomain/himalayan-expedition-success): linters, a consistency check of the site, dependency updates and security scanning. For a client site, the check matters most: a broken image, a stale URL in the sitemap or a 6 MB photograph can no longer reach `main`.
 
 ---
 

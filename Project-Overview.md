@@ -16,7 +16,7 @@ Ophélie provided a PDF mockup of the site she wanted. The brief, kept in French
 
 | Date | Delivery |
 | --- | --- |
-| February 2026 | First complete version of the one-page site, faithful to the mockup, with the animations, the lightbox and the responsive layout |
+| 2025 | First complete version of the one-page site, faithful to the mockup, with the animations, the lightbox and the responsive layout |
 | June 2026 | SEO and GEO pass: JSON-LD graph, visible FAQ, sitemap with images, `llms.txt` and entity files, legal notice page, single site URL |
 | September 2026 | Repository brought to the standard of the other projects: photographs renamed and resized, linters, site check, CI, security and community files (see [CI/CD & automation](CI-CD-and-Automation)) |
 

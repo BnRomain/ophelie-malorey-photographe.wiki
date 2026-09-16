@@ -1,6 +1,6 @@
 # Ophélie Malorey, Photographe
 
-Welcome to the wiki of **Ophélie Malorey, Photographe**, the portfolio website of a photographer based in Toulouse, built as a freelance project under the OptimizIA.xyz brand (February to June 2026).
+Welcome to the wiki of **Ophélie Malorey, Photographe**, the portfolio website of a photographer based in Toulouse, built in 2025 as a freelance project under the OptimizIA.xyz brand, with an SEO and GEO pass in June 2026.
 
 The site is a one-page showcase in vanilla HTML, CSS and JavaScript, with no framework and no build step, hosted on GitHub Pages. On top of the design, it carries a complete SEO and GEO layer so that search engines and AI assistants describe the photographer correctly.
 
