@@ -38,7 +38,7 @@ A ruleset protects `main`:
 
 * no deletion, no force push;
 * every change goes through a pull request;
-* the pull request can only be merged once `lint`, `site`, `docs` and `dependency-review` pass, and the branch is up to date with `main`.
+* the pull request can only be merged once `lint`, `site`, `docs` and `dependency-review` pass.
 
 ## 🤖 Dependabot
 
@@ -47,7 +47,7 @@ Dependabot checks every week:
 * the development tools pinned in `package.json` (html-validate, stylelint, ESLint and their configurations), none of which ships with the site;
 * the GitHub Actions used by the workflows.
 
-Patch and minor updates are grouped in one pull request per ecosystem. The `dependabot-automerge.yml` workflow enables auto-merge on them: GitHub merges the pull request once the required checks of `main` pass. Major updates get a comment asking for a manual review. Dependabot security updates are also enabled.
+Patch and minor updates are grouped in one pull request per ecosystem, major ones get their own. The `dependabot-automerge.yml` workflow enables auto-merge on all of them: GitHub merges the pull request once the required checks of `main` pass, and a failing check keeps the pull request open. The files Dependabot updates have no code owner in `CODEOWNERS`, so its pull requests request no review. Dependabot security updates are also enabled.
 
 ## 🛡️ Security
 
